@@ -74,7 +74,7 @@ class PelangganController extends Controller
         return [
             'nama'           => ['required', 'string', 'max:255'],
             'alamat'         => ['nullable', 'string'],
-            'no_telepon'     => ['required', 'string', 'max:20', Rule::unique('pelanggans', 'no_telepon')->ignore($id)],
+            'no_telepon'     => ['required', 'string', 'max:20', Rule::unique('pelanggan', 'no_telepon')->ignore($id)],
             'catatan_khusus' => ['nullable', 'string'],
         ];
     }
